@@ -13,7 +13,7 @@ export const ASCII_CONFIG = {
   brightness: 1.5,
   contrast: 1.3,
   gamma: 0.58,
-  opacity: 0.78,
+  opacity: 0.68,
   targetFPS: 30,
   flickerIntensity: 0.015,
   brightnessPulseIntensity: 0.06,
