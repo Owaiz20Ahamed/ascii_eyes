@@ -8,7 +8,7 @@ export const FLORAL_FRAME_SRC = `${ASSET_BASE_URL}assets/floral-frame.png`;
 export const ASCII_CONFIG = {
   characters: ' .:-=+*#%@',
   fontFamily: 'monospace',
-  fontSize: 6,
+  fontSize: 5,
   characterSpacing: 1.08,
   brightness: 1.5,
   contrast: 1.3,

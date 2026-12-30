@@ -53,7 +53,7 @@ export default function AsciiCanvas({ videoRef }) {
       const bounds = canvas.getBoundingClientRect();
       if (!bounds.width || !bounds.height) return;
 
-      pixelRatio = Math.min(window.devicePixelRatio || 1, 1.5);
+      pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
       canvasWidth = bounds.width;
       canvasHeight = bounds.height;
       const backingWidth = Math.max(1, Math.round(canvasWidth * pixelRatio));
